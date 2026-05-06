@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Background Color</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+            transition: background-color 0.5s; /* smooth effect */
+        }
+
+        button {
+            padding: 12px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Change Background Color 🎨</h1>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+        function changeColor() {
+            // Generate random RGB values (0–255)
+            let r = Math.floor(Math.random() * 256);
+            let g = Math.floor(Math.random() * 256);
+            let b = Math.floor(Math.random() * 256);
+
+            // Create RGB color
+            let randomColor = "rgb(" + r + "," + g + "," + b + ")";
+
+            // Apply color to background
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+
+</body>
+</html>
